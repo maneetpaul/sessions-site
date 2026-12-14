@@ -1,11 +1,11 @@
 /* The calculator page only; colours and type come from styles.css. */
-.calc { max-width: 680px; margin: 0 auto; padding: 36px 20px 80px; display: flex; flex-direction: column; gap: 18px; }
+.calc { max-width: 680px; margin: 0 auto; padding: 20px 20px 80px; display: flex; flex-direction: column; gap: 18px; }
 .calc h1 { font-size: clamp(34px, 6vw, 48px); }
 .intro { margin: -6px 0 8px; color: var(--ink-soft); font-size: 19px; }
-.in-app { padding: 26px 28px; border-radius: 22px; background: var(--sage-soft); }
-.in-app h2 { font-size: 21px; }
-.in-app p { margin: 8px 0 12px; }
-.in-app a { font-weight: 600; }
+.in-app { margin-bottom: 18px; padding: 20px 24px; border-radius: 22px; background: var(--sage-soft); }
+.in-app p { margin-bottom: 8px; }
+.in-app .in-app-title { margin-bottom: 2px; font-size: 20px; font-weight: 700; }
+.in-app .button { margin-top: 6px; padding: 10px 18px; border-radius: 11px; font-size: 16px; }
 .made { margin-top: 8px; text-align: center; color: var(--ink-soft); font-size: 16px; }
 
 .card {
