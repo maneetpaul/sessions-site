@@ -10,7 +10,7 @@
   <meta property="og:image" content="https://maneetpaul.github.io/sessions-site/img/share.png">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%231d9e75'/%3E%3Ccircle cx='50' cy='50' r='26' fill='none' stroke='%23ffffff' stroke-opacity='0.3' stroke-width='11'/%3E%3Cpath d='M 50 24 A 26 26 0 1 1 25.3 58' fill='none' stroke='%23ffffff' stroke-width='11' stroke-linecap='round'/%3E%3C/svg%3E">
-  <link rel="stylesheet" href="styles.css?v=1">
+  <link rel="stylesheet" href="styles.css?v=2">
 </head>
 <body>
   <header class="top">
@@ -31,7 +31,7 @@
       <p><strong>The short version: Sessions does not collect your data.</strong> There are no accounts, no analytics, no advertising, and no servers operated by us. Everything the app knows lives on your devices and in your own iCloud account.</p>
 
       <h2>What the app stores</h2>
-      <p>Sessions stores your session schedule (start times and durations), your completed session history, your preferences, and the numbers you enter for Hours Goal if you turn it on. This information is kept:</p>
+      <p>Sessions stores your session schedule (start times, lengths and session types), your completed session history, your preferences, and the numbers you enter for Hours Goal if you turn it on. This information is kept:</p>
       <ul>
         <li>On your iPhone and Apple Watch</li>
         <li>In your personal iCloud account, if iCloud Backup is enabled in the app, so your data can be restored on a new device</li>
@@ -39,7 +39,8 @@
       <p>We have no access to your iCloud data. It is protected by your Apple ID and Apple's iCloud security. Turning off iCloud Backup in the app's settings stops this syncing.</p>
 
       <h2>Calendar access</h2>
-      <p>If you enable calendar import, Sessions reads appointments from calendars on your iPhone to create session timers. By design, <strong>only appointment start times are imported</strong>. Event titles, attendees, notes, locations, and any other details are never stored by the app and never leave your device. When you use the option to skip certain events by keyword, event titles are checked in memory at the moment of import and immediately discarded.</p>
+      <p>If you enable calendar import, Sessions reads appointments from calendars on your iPhone to create session timers. It reads each appointment’s start and end time and its title, all on your iPhone.</p>
+      <p><strong>Titles are never saved.</strong> They are used to work out what type each appointment is, such as individual, relational or supervision, and are shown to you on the Match Appointments screen. To remember a match, the app keeps a scrambled code made from the title, along with the type you chose. The title itself is not kept. Attendees, notes and locations are never read.</p>
       <p>You can revoke calendar access at any time in iOS Settings. The app functions fully without it.</p>
 
       <h2>Notifications and haptics</h2>
@@ -47,7 +48,7 @@
 
       <h2>What we do not do</h2>
       <ul>
-        <li>No client information: the app has no place to enter client names or details, by design</li>
+        <li>No client information: the app never asks for client names or details, and never saves the titles of your appointments</li>
         <li>No accounts or sign-in</li>
         <li>No analytics or tracking of any kind</li>
         <li>No advertising and no advertising identifiers</li>

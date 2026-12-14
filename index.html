@@ -10,7 +10,7 @@
   <meta property="og:image" content="https://maneetpaul.github.io/sessions-site/img/share.png">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%231d9e75'/%3E%3Ccircle cx='50' cy='50' r='26' fill='none' stroke='%23ffffff' stroke-opacity='0.3' stroke-width='11'/%3E%3Cpath d='M 50 24 A 26 26 0 1 1 25.3 58' fill='none' stroke='%23ffffff' stroke-width='11' stroke-linecap='round'/%3E%3C/svg%3E">
-  <link rel="stylesheet" href="styles.css?v=1">
+  <link rel="stylesheet" href="styles.css?v=2">
 </head>
 <body>
   <header class="top">
@@ -27,7 +27,7 @@
     <section class="hero">
       <div>
         <h1>Keep time without watching the clock.</h1>
-        <p class="lead">Sessions is a timer for therapists. Your sessions start on their own, and a quiet tap on your wrist tells you where you are in the hour.</p>
+        <p class="lead">Sessions is a timer app for therapists. Appointments start on their own and your phone will change color as time winds down. Apple Watch users can also receive discreet wrist taps.</p>
         <a class="button" href="https://apps.apple.com/app/sessions-therapist-timer/id6786839255">Download on the App&nbsp;Store</a>
         <p class="fine">Free, for iPhone and Apple&nbsp;Watch</p>
         <div class="byline">
@@ -38,7 +38,7 @@
 
       <div class="demo" id="demo">
         <div class="stage" aria-hidden="true">
-          <div class="phone live"><div class="screen"><span class="left" id="left">30</span><span class="unit" id="unit">minutes left</span></div></div>
+          <div class="phone live"><div class="screen"><span class="left" id="left">30:00</span><span class="unit">ends 3:50 PM</span></div></div>
           <div class="watch">
             <svg viewBox="0 0 100 100"><circle cx="50" cy="50" r="43" fill="none" stroke="#262b29" stroke-width="9"/><circle class="ring" id="ring" cx="50" cy="50" r="43" fill="none" stroke-width="9" stroke-linecap="round" pathLength="1" stroke-dasharray=".6 1" transform="rotate(-90 50 50)"/></svg>
             <span id="wrist">30:00</span>
@@ -57,7 +57,7 @@
       <div>
         <h2>Your day sets itself up</h2>
         <div class="points">
-          <div><h3>From your calendar</h3><p>Appointments come in from the calendar you already use. Only the start times are read.</p></div>
+          <div><h3>From your calendar</h3><p>Appointments come in from the calendar you already use, sorted into individual, relational, supervision or a type of your own.</p></div>
           <div><h3>Repeating sessions</h3><p>Add a weekly or every-other-week session once, and it stays on your schedule.</p></div>
           <div><h3>Quick Session</h3><p>Someone needs to be seen now? Pick a length and it starts right away.</p></div>
           <div><h3>Early or late starts</h3><p>Keep the full length or end on time. Your watch and alerts follow.</p></div>
@@ -71,7 +71,8 @@
         <h2>See when you’ll finish your hours</h2>
         <div class="points">
           <div><h3>Hours Goal</h3><p>Working toward a degree or a license? Add your hours, weekly clients and deadline to see roughly when you’ll get there.</p></div>
-          <div><h3>On the web too</h3><p>MFT students can use the same calculator here, free and without the app.</p></div>
+          <div><h3>Insights</h3><p>Your lifetime total, weekly average and busiest days, plus a heatmap of your year. Supervision is timed but kept out of your session counts.</p></div>
+          <div><h3>On the web too</h3><p>MFT students can use the hours calculator here, free and without the app.</p></div>
         </div>
         <p class="more"><a href="hours.html">Open the hours calculator</a></p>
       </div>
@@ -84,29 +85,15 @@
         <div class="points">
           <div><h3>On your desk</h3><p>Prop up your iPhone and the whole screen is the timer, easy to read from across the room. Hide the numbers if you only want the color.</p></div>
           <div><h3>On iPhone Duo</h3><p>Stand it half open. The timer fills the top half, with the controls below.</p></div>
-          <div><h3>On your lock and home screens</h3><p>A live countdown while you’re in session, and widgets for your day and your totals with Sessions Pro.</p></div>
+          <div><h3>On your lock and home screens</h3><p>A live countdown while you’re in session, and widgets for your day and your totals.</p></div>
         </div>
       </div>
     </section>
 
     <section class="private">
-      <h2>Client names never enter the app</h2>
-      <p>There is nowhere to type one. Sessions has no accounts, no ads and no tracking. Your schedule stays on your devices and in your own iCloud.</p>
-      <p><a href="privacy.html">Read the privacy policy</a></p>
-    </section>
-
-    <section class="plans">
-      <h2>Free to use. Pro if you want more.</h2>
-      <div class="grid">
-        <div class="plan">
-          <h3>Sessions</h3><p class="price">Free</p>
-          <ul><li>Automatic timing on iPhone and Apple&nbsp;Watch</li><li>Wrist taps and the full-screen timer</li><li>Calendar import and repeating sessions</li><li>Hours Goal</li><li>Your lifetime, daily and weekly counts</li></ul>
-        </div>
-        <div class="plan">
-          <h3>Sessions Pro</h3><p class="price">$9.99 once, with Family Sharing. No subscription.</p>
-          <ul><li>Home and lock screen widgets</li><li>Your own session goal, with a projected date</li><li>The days and hours you tend to work</li><li>A heatmap of your year</li><li>Milestones and personal records</li></ul>
-        </div>
-      </div>
+      <h2>Client names are never saved</h2>
+      <p>Calendar titles are only used on your iPhone, to tell what type each appointment is. Sessions has no accounts, no ads and no tracking, and your schedule stays on your devices and in your own iCloud.</p>
+      <a class="button" href="privacy.html">Read the privacy policy</a>
     </section>
 
     <!-- Maneet: this note is a draft in your voice. Change it freely. -->
@@ -133,6 +120,6 @@
       </nav>
     </div>
   </footer>
-  <script src="script.js?v=1"></script>
+  <script src="script.js?v=2"></script>
 </body>
 </html>

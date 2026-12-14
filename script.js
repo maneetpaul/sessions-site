@@ -26,8 +26,7 @@ function show() {
   const left = TOTAL - Number($('scrub').value);
   const [taps, words] = moment(left);
   $('demo').style.setProperty('--now', urgency(left));
-  $('left').textContent = left;
-  $('unit').textContent = left === 1 ? 'minute left' : 'minutes left';
+  $('left').textContent = `${left}:00`;
   $('wrist').textContent = `${left}:00`;
   $('ring').style.strokeDasharray = `${left / TOTAL} 1`;
   $('ring').style.strokeLinecap = left ? 'round' : 'butt';
